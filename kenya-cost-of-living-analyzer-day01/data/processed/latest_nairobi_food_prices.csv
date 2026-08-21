@@ -1,0 +1,7 @@
+country,fnid,market,admin_1,longitude,latitude,cpcv2,product,source_document,period_date,price_type,product_source,unit,unit_type,currency,value
+Kenya,KE0000M012,Nairobi,Nairobi,36.8317,-1.28255,P23490AA,Bread,"Famine Early Warning Systems Network (FEWS NET), Kenya, Price",2026-05-31,Retail,Local,500_g,Weight,KES,65.0
+Kenya,KE0000M012,Nairobi,Nairobi,36.8317,-1.28255,P22110AA,"Cow's Milk (Fresh, Pasteurized)","Famine Early Warning Systems Network (FEWS NET), Kenya, Price",2026-05-31,Retail,Local,500_ml,Volume,KES,60.0
+Kenya,KE0000M012,Nairobi,Nairobi,36.8317,-1.28255,P33360AA,Diesel,"Famine Early Warning Systems Network (FEWS NET), Kenya, Price",2026-05-31,Retail,Local,L,Volume,KES,232.86
+Kenya,KE0000M012,Nairobi,Nairobi,36.8317,-1.28255,P33310AA,Gasoline,"Famine Early Warning Systems Network (FEWS NET), Kenya, Price",2026-05-31,Retail,Local,L,Volume,KES,214.25
+Kenya,KE0000M012,Nairobi,Nairobi,36.8317,-1.28255,P23130AA,Maize Meal,"Famine Early Warning Systems Network (FEWS NET), Kenya, Price",2026-05-31,Retail,Local,2_kg,Weight,KES,168.0
+Kenya,KE0000M012,Nairobi,Nairobi,36.8317,-1.28255,P21549AA,Refined Vegetable Oil,"Famine Early Warning Systems Network (FEWS NET), Kenya, Price",2026-05-31,Retail,Local,L,Volume,KES,600.0
