@@ -1,4 +1,4 @@
-# 🇰🇪 Kenya Cost of Living Analyzer
+#  Kenya Cost of Living Analyzer ke 
 
 ##  Project Overview
 This project is a comprehensive Kenya Cost of Living Analyzer that combines multiple data sources to provide real-time insights into household expenditure, inflation, food prices, fuel costs, and exchange rate impacts. It's designed as a data-science product with EDA capabilities, interactive visualizations, and a deployable dashboard.
@@ -92,7 +92,22 @@ kenya-cost-of-living-analyzer/
 '''Prerequisites
 Python 3.8+
 Anaconda or Miniconda (recommended)
-Git 
+Git                        
+## Step 1: Clone the Repository
+```bash
+git clone https://github.com/yourusername/kenya-cost-of-living-analyzer.git
+cd kenya-cost-of-living-analyzer
+Step 2: Create Virtual Environment
+```bash  
+## Using conda
+conda create -n cost_of_living python=3.9
+conda activate cost_of_living  
+# OR using venv
+python -m venv venv
+source venv/bin/activate  # On Windows: venv\Scripts\activate
+Step 3: Install Dependencies
+'''bash
+pip install -r requirements.txt
 
 
 
@@ -120,6 +135,82 @@ Generated charts will appear in:
 ```text
 visualizations/
 ```
+## 📊 Key Features
+1. Weighted Inflation Calculation
+Uses KIHBS 2021/22 expenditure weights (12 divisions)
+
+Calculates MoM, YoY, and Annualized inflation
+
+More accurate than using "All Items" CPI alone
+
+2. Inflation Heatmap
+Visualizes month-on-month inflation across all 12 divisions
+
+Color-coded to identify patterns (Red = High inflation, Blue = Deflation)
+
+Configurable date range (default: last 24 months)
+
+3. Shock Detector
+Identifies months where inflation spiked >2 standard deviations
+
+Flags extreme price movements in specific divisions
+
+Timeline view showing number of shocks per month
+
+4. Food Price Monitor
+Tracks 7 staple foods in Nairobi
+
+Historical trends since 2005
+
+Highlights food inflation vs overall inflation
+
+5. Fuel Price Dashboard
+Comparison of Petrol, Diesel, Kerosene across 5 cities
+
+City-wise price variations
+
+Real-time (latest EPRA cycle)
+
+6. Exchange Rate Impact
+Tracks USD/KES and other major currencies
+
+Shows import cost pressure
+
+Correlates with inflation trends
+
+7. Custom Basket Builder
+Users input their own expenditure weights
+
+Calculates personal inflation rate
+
+Compares to official national inflation
+
+Reveals if user is affected more or less than average
+
+8. Data Export
+Exports cleaned datasets as CSV
+
+Saves charts as HTML for embedding
+
+Ready for further analysis or reporting
+
+📈 Visualizations Included
+Weighted CPI Trend - Line chart of overall inflation
+
+All Divisions Overlay - Compare all 12 divisions on one chart
+
+Inflation Heatmap - Monthly inflation matrix by division
+
+Volatility Ranking - Most unstable divisions (6-month rolling std dev)
+
+Food Price Trends - Individual charts for each staple food
+
+Fuel Price Bar Chart - City comparison by product
+
+Shock Timeline - Bar chart of shock frequency
+
+Exchange Rate Dashboard - Latest rates and trends
+
 
 ## 📈 Planned upgrades
 
